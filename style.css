@@ -1,0 +1,94 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #e9d5ff);
+    margin: 0;
+    padding: 35px 15px;
+    color: #222;
+}
+
+.container {
+    background: white;
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 28px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+    text-align: center;
+    color: #4f46e5;
+    font-size: 26px;
+    margin-top: 0;
+}
+
+.intro {
+    text-align: center;
+    color: #555;
+}
+
+form label {
+    display: block;
+    margin-top: 16px;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input:not([type="radio"]), textarea, select {
+    display: block;
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font: inherit;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.radio-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+form .radio-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin: 4px 0 0;
+    font-weight: normal;
+}
+
+button {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin-top: 24px;
+    background: #4f46e5;
+    color: white;
+    border: 0;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #3730a3;
+}
+
+.form-message {
+    color: #b91c1c;
+    text-align: center;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+    }
+}
